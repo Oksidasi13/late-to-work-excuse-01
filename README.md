@@ -15,3 +15,5 @@ node main.ts
 
 Writes the single line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`
 (default `/output`).
+
+Bounty: https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf
